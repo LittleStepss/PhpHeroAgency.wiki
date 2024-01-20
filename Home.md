@@ -35,3 +35,4 @@ Le projet suit la structure standard d'un projet Laravel :
 - `resources/` : contient les vues, les fichiers de langue et les assets compilés.
 - `routes/` : contient toutes les routes de l'application.
 - `tests/` : contient les tests unitaires et de fonctionnalité.
+![image](https://github.com/LittleStepss/PhpHeroAgency/assets/99460074/604f1b72-5115-48aa-bcea-8e1132743c26)
